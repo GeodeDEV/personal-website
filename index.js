@@ -1,0 +1,38 @@
+const openPopup = document.getElementById("openPopup")
+const overlay = document.getElementById("overlay")
+const popup = document.getElementById("popup")
+
+openPopup.addEventListener("click", function(){
+    overlay.style.display = "flex"
+})
+
+overlay.addEventListener("click", function(e){
+    if (e.target === overlay) {
+        overlay.style.display = "none"
+    }
+})
+
+const discordID = "1289242085509169172"
+
+async function getDiscordProfile(){
+    const response = await fetch(
+        `https://api.lanyard.rest/v1/users/${discordID}`
+    )
+
+    const result = await response.json()
+    const user = result.data.discord_user
+
+    const avatar = user.avatar
+
+    document.getElementById("discordPFP").src = `https://cdn.discordapp.com/avatars/${discordID}/${avatar}.png?size=128`
+
+    document.getElementById("discordName").textContent = user.username
+}
+
+getDiscordProfile()
+
+const dText = document.getElementById("dText") 
+
+dText.addEventListener("click", function(){
+    window.location.href = 'https://discord.com/users/1289242085509169172'
+})

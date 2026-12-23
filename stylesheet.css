@@ -15,6 +15,67 @@ html, body{
     font-family: "Saira", sans-serif;
 }
 
+#overlay{
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index:9999;
+    background-color: #00000052;
+    backdrop-filter: blur(2px);
+
+    justify-content: center;
+    align-items: center;
+    transition: all 0.4 ease
+}
+
+#popup{
+    background: radial-gradient(
+        ellipse at top,
+        #1a1a1a,
+        #0c0c0c
+    );
+    text-align: center;
+    color: white;
+    border-radius: 12px;
+    width: 20%;
+    height: 20vh;
+    outline: 2px solid #5965f1;
+    box-shadow: 0px 0px 10px 0px #5966f1;
+}
+
+
+.discordBanner{
+    padding: 0;
+    margin: 0;
+    object-fit:cover;
+    width: 100%;
+    height: 35%;
+    border-radius: 12px 12px 0px 0px;
+}
+
+#discordPFP{
+    border-radius: 999px;
+    width: 20%;
+}
+
+#dText{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 65%;
+    gap:5%;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+#dText p{
+    font-size: 1rem;
+}
+
+#dText:hover{
+    cursor: pointer;
+}
+
 .header{
     display: flex;
     align-items: center;
@@ -37,7 +98,7 @@ html, body{
 
 .header-content h1{
     color: white;
-    font-size: 2rem;
+    font-size: 2.5rem;
     font-weight: 500;
     text-align: center;
     font-family: "Saira", sans-serif;
