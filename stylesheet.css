@@ -15,6 +15,46 @@ html, body{
     font-family: "Saira", sans-serif;
 }
 
+.discordInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:1px;
+}
+
+#discordName{
+    margin: 0;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.discordInfo p{
+    margin: 0;
+}
+
+.discordStatus{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    color: white;
+}
+
+.discordStatus p{
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 100;
+}
+
+.status{
+    background-color: #8400ff79;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    flex-shrink: 0;
+}
+
 #overlay{
     display: none;
     position: fixed;
@@ -39,7 +79,7 @@ html, body{
     border-radius: 12px;
     width: min(90%, 400px);
     min-height: 180px;
-    height: 309px;
+    height: 250px;
     outline: 2px solid #5965f1;
     box-shadow: 0px 0px 10px 0px #5966f1;
 }
@@ -57,6 +97,7 @@ html, body{
 #discordPFP{
     border-radius: 999px;
     width: 20%;
+    object-fit: cover;
 }
 
 #dText{
@@ -65,12 +106,6 @@ html, body{
     justify-content: center;
     height: 65%;
     gap:5%;
-    padding-left: 5px;
-    padding-right: 5px;
-}
-
-#dText p{
-    font-size: 1rem;
 }
 
 #dText:hover{
