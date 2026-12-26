@@ -36,3 +36,17 @@ const dText = document.getElementById("dText")
 dText.addEventListener("click", function(){
     window.location.href = 'https://discord.com/users/1289242085509169172'
 })
+
+const starWrapper = document.querySelector(".star-wrapper")
+
+function scaleStars() {
+    if (window.innerWidth > 1920){
+        starWrapper.style.transform = `scale(${window.innerWidth / 1920})`
+        starWrapper.style.transformOrigin = "top left"
+    } else {
+        starWrapper.style.transform = "scale(1)"
+    }
+}
+scaleStars()
+
+window.addEventListener("resize", scaleStars)

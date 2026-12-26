@@ -311,6 +311,8 @@ html, body{
     overflow: hidden;
     pointer-events: none;
     z-index: 0;
+    transform: scale(calc(100vw / 1920));
+    transform-origin: top left;
 }
 
 *{
@@ -318,8 +320,8 @@ html, body{
 }
 
 #stars{
-    width: 1px;
-    height: 1px;
+    width: 2px;
+    height: 2px;
     background:transparent;
     animation: animStar 50s linear infinite;
     box-shadow: 779px 1331px #fff, 324px 42px #fff, 303px 586px #fff,
