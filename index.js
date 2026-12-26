@@ -30,6 +30,28 @@ async function getDiscordProfile(){
 
     document.getElementById("statusText").textContent = result.data.discord_status
 
+    const icon = document.querySelector(".status")
+
+    if (result.data.discord_status === "online"){
+        icon.style.backgroundColor = "#19d300";
+    }
+
+    else if (result.data.discord_status === "dnd"){
+        icon.style.backgroundColor = "#bd0000";
+    }
+
+    else if (result.data.discord_status === "idle"){
+        icon.style.backgroundColor = "#ffa600";
+    }
+
+    else if (result.data.discord_status === "offline"){
+        icon.style.backgroundColor = "#424242";
+    }
+
+    else{
+        icon.style.backgroundColor = "#a200ff"
+    }
+
     console.log(result.data.discord_status)
 }
 
