@@ -28,24 +28,26 @@ async function getDiscordProfile(){
 
     document.getElementById("discordName").textContent = user.username
 
-    document.getElementById("statusText").textContent = result.data.discord_status
-
     const icon = document.querySelector(".status")
 
     if (result.data.discord_status === "online"){
         icon.style.backgroundColor = "#19d300";
+        document.getElementById("statusText").textContent = "Online"
     }
 
     else if (result.data.discord_status === "dnd"){
         icon.style.backgroundColor = "#bd0000";
+        document.getElementById("statusText").textContent = "Do Not Disturb"
     }
 
     else if (result.data.discord_status === "idle"){
         icon.style.backgroundColor = "#ffa600";
+        document.getElementById("statusText").textContent = "Idle"
     }
 
     else if (result.data.discord_status === "offline"){
         icon.style.backgroundColor = "#424242";
+        document.getElementById("statusText").textContent = "Offline"
     }
 
     else{
