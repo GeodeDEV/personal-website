@@ -27,6 +27,10 @@ async function getDiscordProfile(){
     document.getElementById("discordPFP").src = `https://cdn.discordapp.com/avatars/${discordID}/${avatar}.png?size=128`
 
     document.getElementById("discordName").textContent = user.username
+
+    document.getElementById("statusText").textContent = result.data.discord_status
+
+    console.log(result.data.discord_status)
 }
 
 getDiscordProfile()
