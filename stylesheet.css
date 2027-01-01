@@ -56,15 +56,33 @@ html, body{
 }
 
 #overlay{
-    display: none;
+    display: flex;
     position: fixed;
     inset: 0;
     z-index:9999;
-    background-color: #00000052;
-    backdrop-filter: blur(3px);
     justify-content: center;
     align-items: center;
-    transition: all 0.4 ease
+
+    background-color: #00000052;
+    backdrop-filter: blur(0px);
+    pointer-events: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 
+        opacity 0.3s ease,
+        backdrop-filter 0.3s ease,
+        visibility 0.3s ease;
+}
+
+#overlay.active{
+    opacity: 1;
+    visibility: visible;
+    backdrop-filter: blur(5px);
+    pointer-events: auto;
+
+    transition: opacity 0.3s ease, backdrop-filter 0.3s ease;
 }
 
 #popup{
@@ -81,6 +99,18 @@ html, body{
     height: 280px;
     outline: 2px solid #5965f1;
     box-shadow: 0px 0px 10px 0px #5966f1;
+
+    opacity: 0;
+    transform: scale(0.85);
+    
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease
+}
+
+#overlay.active #popup{
+    opacity: 1;
+    transform: scale(1);
 }
 
 

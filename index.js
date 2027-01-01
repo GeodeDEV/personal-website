@@ -3,12 +3,12 @@ const overlay = document.getElementById("overlay")
 const popup = document.getElementById("popup")
 
 openPopup.addEventListener("click", function(){
-    overlay.style.display = "flex"
+    overlay.classList.add("active");
 })
 
 overlay.addEventListener("click", function(e){
     if (e.target === overlay) {
-        overlay.style.display = "none"
+        overlay.classList.remove("active");
     }
 })
 
