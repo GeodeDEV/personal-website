@@ -1,3 +1,6 @@
+// bro stop going through my scripts
+// like you're not going to find anything
+
 const openPopup = document.getElementById("openPopup")
 const overlay = document.getElementById("overlay")
 const popup = document.getElementById("popup")
